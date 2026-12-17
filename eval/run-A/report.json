@@ -1,0 +1,305 @@
+{
+  "counts": {
+    "tumor present": 22,
+    "suspicious for tumor": 0,
+    "no tumor seen": 27,
+    "non-diagnostic": 0
+  },
+  "failed": [],
+  "tiles": [
+    {
+      "tile": "tile_x023552_y020480.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade lymphoma with a diffuse pattern of small to medium-sized cells. There is a lack of normal lymph node architecture, with a high nuclear-to-cytoplasmic ratio and prominent nucleoli."
+    },
+    {
+      "tile": "tile_x026624_y019456.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade lymphoma with numerous atypical lymphocytes and a high nuclear-to-cytoplasmic ratio. There is a lack of normal lymph node architecture."
+    },
+    {
+      "tile": "tile_x032768_y031744.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. There is a high degree of cellular pleomorphism and mitotic activity, consistent with a metastatic carcinoma."
+    },
+    {
+      "tile": "tile_x032768_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. There is a high degree of cellular pleomorphism and mitotic activity, consistent with a metastatic carcinoma."
+    },
+    {
+      "tile": "tile_x033792_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x033792_y031744.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. There is a high degree of cellular pleomorphism and mitotic activity."
+    },
+    {
+      "tile": "tile_x033792_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. There is a high degree of cellular pleomorphism and mitotic activity, consistent with a metastatic carcinoma."
+    },
+    {
+      "tile": "tile_x034816_y029696.png",
+      "tissue": "liver",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade tumor with numerous large, atypical cells and prominent nucleoli. The tumor cells are infiltrating the liver parenchyma."
+    },
+    {
+      "tile": "tile_x034816_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x034816_y031744.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x034816_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. There is a high degree of cellular pleomorphism and mitotic activity."
+    },
+    {
+      "tile": "tile_x035840_y031744.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells infiltrating the lymph node architecture. There is a high nuclear-to-cytoplasmic ratio and prominent nucleoli, consistent with metastatic carcinoma."
+    },
+    {
+      "tile": "tile_x035840_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells infiltrating the lymph node architecture. There is a high nuclear-to-cytoplasmic ratio and prominent nucleoli, consistent with metastatic carcinoma."
+    },
+    {
+      "tile": "tile_x037888_y014336.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade lymphoma with numerous atypical lymphocytes and a high nuclear-to-cytoplasmic ratio. There is a lack of normal lymph node architecture, with a diffuse infiltration of tumor cells."
+    },
+    {
+      "tile": "tile_x038912_y034816.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x038912_y035840.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x038912_y036864.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x039936_y035840.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade lymphoma with numerous atypical lymphocytes and a high nuclear-to-cytoplasmic ratio. There is a lack of normal lymph node architecture, with a diffuse infiltration of neoplastic cells."
+    },
+    {
+      "tile": "tile_x039936_y036864.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x046080_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x047104_y029696.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x047104_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated tumor with numerous atypical cells and prominent nucleoli. The tumor cells are infiltrating the surrounding lymph node architecture."
+    },
+    {
+      "tile": "tile_x017408_y027648.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a section of lymph node architecture with a prominent lymphatic vessel. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x017408_y029696.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-power view of a lymph node with a prominent lymphoid follicle. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x019456_y020480.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a typical lymph node architecture with a prominent cortex and medulla. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x020480_y017408.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes and other mononuclear cells, consistent with a normal or reactive lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x021504_y020480.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with no evidence of metastatic tumor cells."
+    },
+    {
+      "tile": "tile_x023552_y021504.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x024576_y021504.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x025600_y023552.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a section of lymph node architecture with a predominance of lymphocytes and some adipose tissue. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x026624_y014336.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-power view of a lymph node with a predominance of lymphocytes and some adipose tissue. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x026624_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with numerous small, round cells. There is no evidence of metastatic tumor cells in this field."
+    },
+    {
+      "tile": "tile_x027648_y015360.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with numerous small, round cells. There are no definitive features of metastatic tumor cells in this field."
+    },
+    {
+      "tile": "tile_x027648_y021504.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x028672_y012288.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x028672_y015360.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a typical lymph node architecture with a prominent lymphoid follicle and surrounding stroma. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x030720_y015360.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a typical lymph node architecture with a prominent lymphoid follicle and surrounding stroma. No atypical cells or tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x032768_y016384.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a typical lymph node architecture with a mixture of lymphocytes and adipose tissue. No evidence of metastatic tumor cells is present in this field."
+    },
+    {
+      "tile": "tile_x032768_y022528.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with no evidence of metastatic tumor cells."
+    },
+    {
+      "tile": "tile_x034816_y021504.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x036864_y012288.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x036864_y018432.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with no evidence of metastatic tumor cells."
+    },
+    {
+      "tile": "tile_x037888_y022528.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with numerous small, round cells. There is no evidence of metastatic tumor cells in this field."
+    },
+    {
+      "tile": "tile_x038912_y011264.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x038912_y013312.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphoid infiltrate with numerous small, round cells. There is no evidence of metastatic tumor cells in this field."
+    },
+    {
+      "tile": "tile_x038912_y019456.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a high-grade lymphocytic infiltrate with no evidence of metastatic tumor cells."
+    },
+    {
+      "tile": "tile_x039936_y018432.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes, consistent with a normal lymph node architecture. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x047104_y052224.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a relatively uniform background of lymphocytes and stroma without any evidence of metastatic tumor cells."
+    },
+    {
+      "tile": "tile_x055296_y052224.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a section of lymph node architecture with a predominance of lymphocytes and a few scattered histiocytes. No atypical cells or tumor cells are identified in this field."
+    }
+  ]
+}

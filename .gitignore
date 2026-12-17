@@ -1,0 +1,50 @@
+# 依賴套件
+node_modules/
+
+# 大型檔案：可依 README 重新下載或產生
+models/
+slides/
+*.gguf
+*.tif
+*.tiff
+*.svs
+*.ndpi
+*.mrxs
+
+# tiles/：只保留各切片的判讀結果 report.json（整張切片判讀約需 23 分鐘，且結果隨 llama.cpp 版本而變）
+tiles/**
+!tiles/**/
+!tiles/*/report.json
+
+# eval/ 中的 tile 影像（保留 labels.json、report.json、腳本與 run-*.log）
+eval/**/*.png
+eval/**/*.jpg
+
+# eval/ 中文章未採用的試跑結果
+eval/run-B-nondiagnostic/
+eval/run-B-nondiagnostic.log
+eval/run-min1120/
+eval/run-min1120.log
+
+# eval/ 的 llama-server log：只保留文章表格與整張切片對應的設定
+eval/server-*.log
+!eval/server-A.log
+!eval/server-C.log
+!eval/server-D.log
+!eval/server-budget0.log
+!eval/server-full.log
+
+# 環境變數與機密
+.env
+.env.*
+
+# 編輯器與作業系統
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 其他
+npm-debug.log*
+*.tsbuildinfo

@@ -1,0 +1,717 @@
+[1/709] tile_x014336_y021504.png → tumor present
+[2/709] tile_x014336_y022528.png → no tumor seen
+[3/709] tile_x014336_y039936.png → no tumor seen
+[4/709] tile_x015360_y020480.png → no tumor seen
+[5/709] tile_x015360_y021504.png → no tumor seen
+[6/709] tile_x016384_y019456.png → no tumor seen
+[7/709] tile_x016384_y020480.png → no tumor seen
+[8/709] tile_x017408_y016384.png → no tumor seen
+[9/709] tile_x017408_y018432.png → no tumor seen
+[10/709] tile_x017408_y019456.png → no tumor seen
+[11/709] tile_x017408_y027648.png → no tumor seen
+[12/709] tile_x017408_y029696.png → no tumor seen
+[13/709] tile_x017408_y034816.png → no tumor seen
+[14/709] tile_x018432_y017408.png → no tumor seen
+[15/709] tile_x018432_y026624.png → no tumor seen
+[16/709] tile_x018432_y027648.png → no tumor seen
+[17/709] tile_x018432_y028672.png → no tumor seen
+[18/709] tile_x018432_y031744.png → no tumor seen
+[19/709] tile_x018432_y032768.png → no tumor seen
+[20/709] tile_x018432_y033792.png → no tumor seen
+[21/709] tile_x018432_y034816.png → no tumor seen
+[22/709] tile_x018432_y035840.png → no tumor seen
+[23/709] tile_x018432_y036864.png → no tumor seen
+[24/709] tile_x019456_y020480.png → no tumor seen
+[25/709] tile_x019456_y027648.png → no tumor seen
+[26/709] tile_x019456_y028672.png → no tumor seen
+[27/709] tile_x019456_y030720.png → no tumor seen
+[28/709] tile_x019456_y031744.png → no tumor seen
+[29/709] tile_x019456_y036864.png → no tumor seen
+[30/709] tile_x019456_y037888.png → no tumor seen
+[31/709] tile_x019456_y038912.png → no tumor seen
+[32/709] tile_x019456_y039936.png → no tumor seen
+[33/709] tile_x020480_y016384.png → no tumor seen
+[34/709] tile_x020480_y017408.png → no tumor seen
+[35/709] tile_x020480_y018432.png → no tumor seen
+[36/709] tile_x020480_y019456.png → no tumor seen
+[37/709] tile_x020480_y020480.png → no tumor seen
+[38/709] tile_x020480_y021504.png → no tumor seen
+[39/709] tile_x020480_y022528.png → tumor present
+[40/709] tile_x020480_y023552.png → no tumor seen
+[41/709] tile_x020480_y030720.png → no tumor seen
+[42/709] tile_x020480_y039936.png → no tumor seen
+[43/709] tile_x020480_y040960.png → no tumor seen
+[44/709] tile_x021504_y018432.png → no tumor seen
+[45/709] tile_x021504_y019456.png → no tumor seen
+[46/709] tile_x021504_y020480.png → no tumor seen
+[47/709] tile_x021504_y021504.png → no tumor seen
+[48/709] tile_x021504_y022528.png → tumor present
+[49/709] tile_x021504_y023552.png → no tumor seen
+[50/709] tile_x021504_y024576.png → no tumor seen
+[51/709] tile_x021504_y025600.png → no tumor seen
+[52/709] tile_x021504_y029696.png → no tumor seen
+[53/709] tile_x021504_y030720.png → no tumor seen
+[54/709] tile_x021504_y040960.png → no tumor seen
+[55/709] tile_x021504_y041984.png → no tumor seen
+[56/709] tile_x022528_y013312.png → no tumor seen
+[57/709] tile_x022528_y017408.png → no tumor seen
+[58/709] tile_x022528_y018432.png → no tumor seen
+[59/709] tile_x022528_y019456.png → no tumor seen
+[60/709] tile_x022528_y020480.png → no tumor seen
+[61/709] tile_x022528_y021504.png → no tumor seen
+[62/709] tile_x022528_y022528.png → no tumor seen
+[63/709] tile_x022528_y023552.png → no tumor seen
+[64/709] tile_x022528_y024576.png → no tumor seen
+[65/709] tile_x022528_y025600.png → no tumor seen
+[66/709] tile_x022528_y026624.png → no tumor seen
+[67/709] tile_x022528_y028672.png → no tumor seen
+[68/709] tile_x022528_y029696.png → no tumor seen
+[69/709] tile_x022528_y040960.png → no tumor seen
+[70/709] tile_x022528_y041984.png → no tumor seen
+[71/709] tile_x023552_y016384.png → no tumor seen
+[72/709] tile_x023552_y017408.png → no tumor seen
+[73/709] tile_x023552_y018432.png → no tumor seen
+[74/709] tile_x023552_y019456.png → no tumor seen
+[75/709] tile_x023552_y020480.png → no tumor seen
+[76/709] tile_x023552_y021504.png → no tumor seen
+[77/709] tile_x023552_y022528.png → no tumor seen
+[78/709] tile_x023552_y023552.png → no tumor seen
+[79/709] tile_x023552_y024576.png → no tumor seen
+[80/709] tile_x023552_y026624.png → no tumor seen
+[81/709] tile_x023552_y027648.png → no tumor seen
+[82/709] tile_x023552_y028672.png → no tumor seen
+[83/709] tile_x023552_y029696.png → no tumor seen
+[84/709] tile_x023552_y041984.png → no tumor seen
+[85/709] tile_x024576_y015360.png → no tumor seen
+[86/709] tile_x024576_y016384.png → no tumor seen
+[87/709] tile_x024576_y017408.png → no tumor seen
+[88/709] tile_x024576_y018432.png → no tumor seen
+[89/709] tile_x024576_y019456.png → no tumor seen
+[90/709] tile_x024576_y020480.png → no tumor seen
+[91/709] tile_x024576_y021504.png → no tumor seen
+[92/709] tile_x024576_y022528.png → no tumor seen
+[93/709] tile_x024576_y023552.png → no tumor seen
+[94/709] tile_x024576_y027648.png → no tumor seen
+[95/709] tile_x024576_y028672.png → no tumor seen
+[96/709] tile_x024576_y029696.png → no tumor seen
+[97/709] tile_x024576_y041984.png → no tumor seen
+[98/709] tile_x024576_y043008.png → no tumor seen
+[99/709] tile_x025600_y012288.png → no tumor seen
+[100/709] tile_x025600_y014336.png → no tumor seen
+[101/709] tile_x025600_y015360.png → no tumor seen
+[102/709] tile_x025600_y016384.png → no tumor seen
+[103/709] tile_x025600_y017408.png → no tumor seen
+[104/709] tile_x025600_y018432.png → tumor present
+[105/709] tile_x025600_y019456.png → no tumor seen
+[106/709] tile_x025600_y020480.png → no tumor seen
+[107/709] tile_x025600_y021504.png → no tumor seen
+[108/709] tile_x025600_y022528.png → no tumor seen
+[109/709] tile_x025600_y023552.png → no tumor seen
+[110/709] tile_x025600_y026624.png → no tumor seen
+[111/709] tile_x025600_y027648.png → no tumor seen
+[112/709] tile_x025600_y028672.png → no tumor seen
+[113/709] tile_x025600_y029696.png → no tumor seen
+[114/709] tile_x025600_y030720.png → no tumor seen
+[115/709] tile_x025600_y039936.png → no tumor seen
+[116/709] tile_x025600_y040960.png → no tumor seen
+[117/709] tile_x025600_y041984.png → no tumor seen
+[118/709] tile_x026624_y011264.png → no tumor seen
+[119/709] tile_x026624_y013312.png → no tumor seen
+[120/709] tile_x026624_y014336.png → no tumor seen
+[121/709] tile_x026624_y015360.png → no tumor seen
+[122/709] tile_x026624_y016384.png → no tumor seen
+[123/709] tile_x026624_y017408.png → no tumor seen
+[124/709] tile_x026624_y018432.png → no tumor seen
+[125/709] tile_x026624_y019456.png → tumor present
+[126/709] tile_x026624_y020480.png → no tumor seen
+[127/709] tile_x026624_y021504.png → no tumor seen
+[128/709] tile_x026624_y022528.png → no tumor seen
+[129/709] tile_x026624_y025600.png → no tumor seen
+[130/709] tile_x026624_y026624.png → no tumor seen
+[131/709] tile_x026624_y027648.png → tumor present
+[132/709] tile_x026624_y028672.png → tumor present
+[133/709] tile_x026624_y029696.png → tumor present
+[134/709] tile_x026624_y030720.png → no tumor seen
+[135/709] tile_x026624_y031744.png → no tumor seen
+[136/709] tile_x026624_y032768.png → no tumor seen
+[137/709] tile_x026624_y038912.png → no tumor seen
+[138/709] tile_x026624_y039936.png → no tumor seen
+[139/709] tile_x026624_y040960.png → no tumor seen
+[140/709] tile_x026624_y041984.png → no tumor seen
+[141/709] tile_x027648_y012288.png → no tumor seen
+[142/709] tile_x027648_y013312.png → no tumor seen
+[143/709] tile_x027648_y014336.png → no tumor seen
+[144/709] tile_x027648_y015360.png → no tumor seen
+[145/709] tile_x027648_y017408.png → no tumor seen
+[146/709] tile_x027648_y018432.png → no tumor seen
+[147/709] tile_x027648_y019456.png → no tumor seen
+[148/709] tile_x027648_y020480.png → no tumor seen
+[149/709] tile_x027648_y021504.png → no tumor seen
+[150/709] tile_x027648_y022528.png → tumor present
+[151/709] tile_x027648_y023552.png → no tumor seen
+[152/709] tile_x027648_y024576.png → no tumor seen
+[153/709] tile_x027648_y025600.png → tumor present
+[154/709] tile_x027648_y026624.png → tumor present
+[155/709] tile_x027648_y027648.png → no tumor seen
+[156/709] tile_x027648_y028672.png → no tumor seen
+[157/709] tile_x027648_y029696.png → tumor present
+[158/709] tile_x027648_y030720.png → no tumor seen
+[159/709] tile_x027648_y031744.png → no tumor seen
+[160/709] tile_x027648_y032768.png → tumor present
+[161/709] tile_x027648_y033792.png → tumor present
+[162/709] tile_x027648_y034816.png → no tumor seen
+[163/709] tile_x027648_y035840.png → no tumor seen
+[164/709] tile_x027648_y036864.png → no tumor seen
+[165/709] tile_x027648_y037888.png → tumor present
+[166/709] tile_x027648_y038912.png → no tumor seen
+[167/709] tile_x027648_y039936.png → no tumor seen
+[168/709] tile_x027648_y040960.png → no tumor seen
+[169/709] tile_x028672_y011264.png → no tumor seen
+[170/709] tile_x028672_y012288.png → no tumor seen
+[171/709] tile_x028672_y013312.png → no tumor seen
+[172/709] tile_x028672_y014336.png → no tumor seen
+[173/709] tile_x028672_y015360.png → no tumor seen
+[174/709] tile_x028672_y020480.png → no tumor seen
+[175/709] tile_x028672_y021504.png → no tumor seen
+[176/709] tile_x028672_y022528.png → no tumor seen
+[177/709] tile_x028672_y023552.png → tumor present
+[178/709] tile_x028672_y024576.png → tumor present
+[179/709] tile_x028672_y025600.png → no tumor seen
+[180/709] tile_x028672_y026624.png → no tumor seen
+[181/709] tile_x028672_y027648.png → no tumor seen
+[182/709] tile_x028672_y028672.png → no tumor seen
+[183/709] tile_x028672_y029696.png → no tumor seen
+[184/709] tile_x028672_y030720.png → no tumor seen
+[185/709] tile_x028672_y031744.png → no tumor seen
+[186/709] tile_x028672_y032768.png → tumor present
+[187/709] tile_x028672_y033792.png → no tumor seen
+[188/709] tile_x028672_y034816.png → no tumor seen
+[189/709] tile_x028672_y035840.png → no tumor seen
+[190/709] tile_x028672_y036864.png → tumor present
+[191/709] tile_x028672_y037888.png → tumor present
+[192/709] tile_x028672_y038912.png → no tumor seen
+[193/709] tile_x028672_y039936.png → no tumor seen
+[194/709] tile_x028672_y040960.png → no tumor seen
+[195/709] tile_x029696_y011264.png → no tumor seen
+[196/709] tile_x029696_y012288.png → no tumor seen
+[197/709] tile_x029696_y013312.png → no tumor seen
+[198/709] tile_x029696_y014336.png → no tumor seen
+[199/709] tile_x029696_y015360.png → no tumor seen
+[200/709] tile_x029696_y021504.png → no tumor seen
+[201/709] tile_x029696_y022528.png → no tumor seen
+[202/709] tile_x029696_y023552.png → no tumor seen
+[203/709] tile_x029696_y024576.png → no tumor seen
+[204/709] tile_x029696_y025600.png → no tumor seen
+[205/709] tile_x029696_y026624.png → no tumor seen
+[206/709] tile_x029696_y027648.png → no tumor seen
+[207/709] tile_x029696_y028672.png → no tumor seen
+[208/709] tile_x029696_y029696.png → no tumor seen
+[209/709] tile_x029696_y030720.png → no tumor seen
+[210/709] tile_x029696_y031744.png → no tumor seen
+[211/709] tile_x029696_y032768.png → tumor present
+[212/709] tile_x029696_y033792.png → no tumor seen
+[213/709] tile_x029696_y034816.png → no tumor seen
+[214/709] tile_x029696_y035840.png → no tumor seen
+[215/709] tile_x029696_y036864.png → no tumor seen
+[216/709] tile_x029696_y037888.png → no tumor seen
+[217/709] tile_x029696_y038912.png → no tumor seen
+[218/709] tile_x029696_y039936.png → no tumor seen
+[219/709] tile_x030720_y009216.png → no tumor seen
+[220/709] tile_x030720_y010240.png → no tumor seen
+[221/709] tile_x030720_y011264.png → no tumor seen
+[222/709] tile_x030720_y012288.png → no tumor seen
+[223/709] tile_x030720_y013312.png → no tumor seen
+[224/709] tile_x030720_y014336.png → no tumor seen
+[225/709] tile_x030720_y015360.png → no tumor seen
+[226/709] tile_x030720_y021504.png → no tumor seen
+[227/709] tile_x030720_y022528.png → no tumor seen
+[228/709] tile_x030720_y023552.png → no tumor seen
+[229/709] tile_x030720_y024576.png → tumor present
+[230/709] tile_x030720_y025600.png → no tumor seen
+[231/709] tile_x030720_y026624.png → no tumor seen
+[232/709] tile_x030720_y027648.png → tumor present
+[233/709] tile_x030720_y028672.png → no tumor seen
+[234/709] tile_x030720_y029696.png → no tumor seen
+[235/709] tile_x030720_y030720.png → no tumor seen
+[236/709] tile_x030720_y031744.png → no tumor seen
+[237/709] tile_x030720_y032768.png → no tumor seen
+[238/709] tile_x030720_y033792.png → no tumor seen
+[239/709] tile_x030720_y034816.png → no tumor seen
+[240/709] tile_x030720_y035840.png → no tumor seen
+[241/709] tile_x030720_y036864.png → no tumor seen
+[242/709] tile_x030720_y037888.png → no tumor seen
+[243/709] tile_x030720_y038912.png → no tumor seen
+[244/709] tile_x030720_y039936.png → no tumor seen
+[245/709] tile_x031744_y009216.png → tumor present
+[246/709] tile_x031744_y010240.png → no tumor seen
+[247/709] tile_x031744_y011264.png → no tumor seen
+[248/709] tile_x031744_y012288.png → no tumor seen
+[249/709] tile_x031744_y013312.png → no tumor seen
+[250/709] tile_x031744_y014336.png → no tumor seen
+[251/709] tile_x031744_y015360.png → no tumor seen
+[252/709] tile_x031744_y016384.png → no tumor seen
+[253/709] tile_x031744_y021504.png → no tumor seen
+[254/709] tile_x031744_y022528.png → no tumor seen
+[255/709] tile_x031744_y023552.png → no tumor seen
+[256/709] tile_x031744_y024576.png → no tumor seen
+[257/709] tile_x031744_y025600.png → no tumor seen
+[258/709] tile_x031744_y026624.png → no tumor seen
+[259/709] tile_x031744_y027648.png → tumor present
+[260/709] tile_x031744_y028672.png → no tumor seen
+[261/709] tile_x031744_y029696.png → no tumor seen
+[262/709] tile_x031744_y030720.png → no tumor seen
+[263/709] tile_x031744_y031744.png → tumor present
+[264/709] tile_x031744_y032768.png → tumor present
+[265/709] tile_x031744_y033792.png → no tumor seen
+[266/709] tile_x031744_y034816.png → no tumor seen
+[267/709] tile_x031744_y035840.png → no tumor seen
+[268/709] tile_x031744_y036864.png → no tumor seen
+[269/709] tile_x031744_y037888.png → no tumor seen
+[270/709] tile_x031744_y038912.png → no tumor seen
+[271/709] tile_x032768_y009216.png → no tumor seen
+[272/709] tile_x032768_y010240.png → no tumor seen
+[273/709] tile_x032768_y011264.png → no tumor seen
+[274/709] tile_x032768_y012288.png → no tumor seen
+[275/709] tile_x032768_y013312.png → no tumor seen
+[276/709] tile_x032768_y014336.png → no tumor seen
+[277/709] tile_x032768_y015360.png → tumor present
+[278/709] tile_x032768_y016384.png → no tumor seen
+[279/709] tile_x032768_y021504.png → no tumor seen
+[280/709] tile_x032768_y022528.png → no tumor seen
+[281/709] tile_x032768_y023552.png → no tumor seen
+[282/709] tile_x032768_y024576.png → no tumor seen
+[283/709] tile_x032768_y025600.png → no tumor seen
+[284/709] tile_x032768_y026624.png → no tumor seen
+[285/709] tile_x032768_y027648.png → no tumor seen
+[286/709] tile_x032768_y028672.png → tumor present
+[287/709] tile_x032768_y029696.png → no tumor seen
+[288/709] tile_x032768_y030720.png → tumor present
+[289/709] tile_x032768_y031744.png → tumor present
+[290/709] tile_x032768_y032768.png → tumor present
+[291/709] tile_x032768_y033792.png → tumor present
+[292/709] tile_x032768_y034816.png → no tumor seen
+[293/709] tile_x032768_y035840.png → no tumor seen
+[294/709] tile_x032768_y036864.png → no tumor seen
+[295/709] tile_x032768_y037888.png → no tumor seen
+[296/709] tile_x032768_y038912.png → no tumor seen
+[297/709] tile_x033792_y009216.png → no tumor seen
+[298/709] tile_x033792_y010240.png → no tumor seen
+[299/709] tile_x033792_y011264.png → no tumor seen
+[300/709] tile_x033792_y012288.png → no tumor seen
+[301/709] tile_x033792_y013312.png → no tumor seen
+[302/709] tile_x033792_y014336.png → no tumor seen
+[303/709] tile_x033792_y015360.png → no tumor seen
+[304/709] tile_x033792_y016384.png → no tumor seen
+[305/709] tile_x033792_y021504.png → no tumor seen
+[306/709] tile_x033792_y022528.png → no tumor seen
+[307/709] tile_x033792_y023552.png → no tumor seen
+[308/709] tile_x033792_y024576.png → no tumor seen
+[309/709] tile_x033792_y025600.png → no tumor seen
+[310/709] tile_x033792_y026624.png → no tumor seen
+[311/709] tile_x033792_y027648.png → no tumor seen
+[312/709] tile_x033792_y028672.png → no tumor seen
+[313/709] tile_x033792_y029696.png → tumor present
+[314/709] tile_x033792_y030720.png → tumor present
+[315/709] tile_x033792_y031744.png → tumor present
+[316/709] tile_x033792_y032768.png → tumor present
+[317/709] tile_x033792_y033792.png → tumor present
+[318/709] tile_x033792_y034816.png → no tumor seen
+[319/709] tile_x033792_y035840.png → no tumor seen
+[320/709] tile_x033792_y036864.png → no tumor seen
+[321/709] tile_x033792_y037888.png → no tumor seen
+[322/709] tile_x034816_y009216.png → no tumor seen
+[323/709] tile_x034816_y010240.png → no tumor seen
+[324/709] tile_x034816_y011264.png → no tumor seen
+[325/709] tile_x034816_y012288.png → no tumor seen
+[326/709] tile_x034816_y013312.png → no tumor seen
+[327/709] tile_x034816_y014336.png → no tumor seen
+[328/709] tile_x034816_y015360.png → no tumor seen
+[329/709] tile_x034816_y016384.png → no tumor seen
+[330/709] tile_x034816_y020480.png → no tumor seen
+[331/709] tile_x034816_y021504.png → no tumor seen
+[332/709] tile_x034816_y022528.png → no tumor seen
+[333/709] tile_x034816_y023552.png → no tumor seen
+[334/709] tile_x034816_y024576.png → no tumor seen
+[335/709] tile_x034816_y025600.png → no tumor seen
+[336/709] tile_x034816_y026624.png → no tumor seen
+[337/709] tile_x034816_y027648.png → no tumor seen
+[338/709] tile_x034816_y028672.png → no tumor seen
+[339/709] tile_x034816_y029696.png → tumor present
+[340/709] tile_x034816_y030720.png → tumor present
+[341/709] tile_x034816_y031744.png → tumor present
+[342/709] tile_x034816_y032768.png → tumor present
+[343/709] tile_x034816_y033792.png → tumor present
+[344/709] tile_x034816_y034816.png → no tumor seen
+[345/709] tile_x034816_y035840.png → no tumor seen
+[346/709] tile_x034816_y036864.png → no tumor seen
+[347/709] tile_x035840_y009216.png → no tumor seen
+[348/709] tile_x035840_y010240.png → no tumor seen
+[349/709] tile_x035840_y011264.png → no tumor seen
+[350/709] tile_x035840_y012288.png → no tumor seen
+[351/709] tile_x035840_y013312.png → no tumor seen
+[352/709] tile_x035840_y014336.png → no tumor seen
+[353/709] tile_x035840_y015360.png → no tumor seen
+[354/709] tile_x035840_y016384.png → no tumor seen
+[355/709] tile_x035840_y017408.png → tumor present
+[356/709] tile_x035840_y018432.png → tumor present
+[357/709] tile_x035840_y019456.png → no tumor seen
+[358/709] tile_x035840_y020480.png → no tumor seen
+[359/709] tile_x035840_y021504.png → no tumor seen
+[360/709] tile_x035840_y022528.png → no tumor seen
+[361/709] tile_x035840_y023552.png → no tumor seen
+[362/709] tile_x035840_y024576.png → no tumor seen
+[363/709] tile_x035840_y025600.png → no tumor seen
+[364/709] tile_x035840_y026624.png → no tumor seen
+[365/709] tile_x035840_y027648.png → no tumor seen
+[366/709] tile_x035840_y028672.png → tumor present
+[367/709] tile_x035840_y029696.png → tumor present
+[368/709] tile_x035840_y030720.png → tumor present
+[369/709] tile_x035840_y031744.png → tumor present
+[370/709] tile_x035840_y032768.png → tumor present
+[371/709] tile_x035840_y033792.png → no tumor seen
+[372/709] tile_x035840_y034816.png → no tumor seen
+[373/709] tile_x035840_y035840.png → no tumor seen
+[374/709] tile_x036864_y009216.png → no tumor seen
+[375/709] tile_x036864_y010240.png → no tumor seen
+[376/709] tile_x036864_y011264.png → tumor present
+[377/709] tile_x036864_y012288.png → no tumor seen
+[378/709] tile_x036864_y013312.png → no tumor seen
+[379/709] tile_x036864_y014336.png → tumor present
+[380/709] tile_x036864_y015360.png → no tumor seen
+[381/709] tile_x036864_y016384.png → tumor present
+[382/709] tile_x036864_y017408.png → tumor present
+[383/709] tile_x036864_y018432.png → no tumor seen
+[384/709] tile_x036864_y019456.png → tumor present
+[385/709] tile_x036864_y020480.png → no tumor seen
+[386/709] tile_x036864_y021504.png → tumor present
+[387/709] tile_x036864_y022528.png → no tumor seen
+[388/709] tile_x036864_y023552.png → no tumor seen
+[389/709] tile_x036864_y024576.png → tumor present
+[390/709] tile_x036864_y025600.png → no tumor seen
+[391/709] tile_x036864_y026624.png → no tumor seen
+[392/709] tile_x036864_y027648.png → no tumor seen
+[393/709] tile_x036864_y028672.png → tumor present
+[394/709] tile_x036864_y029696.png → no tumor seen
+[395/709] tile_x036864_y030720.png → tumor present
+[396/709] tile_x036864_y031744.png → tumor present
+[397/709] tile_x036864_y032768.png → no tumor seen
+[398/709] tile_x036864_y033792.png → no tumor seen
+[399/709] tile_x036864_y034816.png → no tumor seen
+[400/709] tile_x036864_y035840.png → tumor present
+[401/709] tile_x036864_y036864.png → no tumor seen
+[402/709] tile_x037888_y009216.png → no tumor seen
+[403/709] tile_x037888_y010240.png → no tumor seen
+[404/709] tile_x037888_y011264.png → no tumor seen
+[405/709] tile_x037888_y012288.png → no tumor seen
+[406/709] tile_x037888_y013312.png → tumor present
+[407/709] tile_x037888_y014336.png → no tumor seen
+[408/709] tile_x037888_y015360.png → no tumor seen
+[409/709] tile_x037888_y016384.png → no tumor seen
+[410/709] tile_x037888_y017408.png → no tumor seen
+[411/709] tile_x037888_y018432.png → no tumor seen
+[412/709] tile_x037888_y019456.png → no tumor seen
+[413/709] tile_x037888_y020480.png → no tumor seen
+[414/709] tile_x037888_y021504.png → no tumor seen
+[415/709] tile_x037888_y022528.png → no tumor seen
+[416/709] tile_x037888_y023552.png → no tumor seen
+[417/709] tile_x037888_y024576.png → no tumor seen
+[418/709] tile_x037888_y025600.png → no tumor seen
+[419/709] tile_x037888_y026624.png → no tumor seen
+[420/709] tile_x037888_y027648.png → tumor present
+[421/709] tile_x037888_y028672.png → no tumor seen
+[422/709] tile_x037888_y029696.png → no tumor seen
+[423/709] tile_x037888_y030720.png → no tumor seen
+[424/709] tile_x037888_y031744.png → no tumor seen
+[425/709] tile_x037888_y032768.png → no tumor seen
+[426/709] tile_x037888_y033792.png → no tumor seen
+[427/709] tile_x037888_y034816.png → tumor present
+[428/709] tile_x037888_y035840.png → tumor present
+[429/709] tile_x037888_y036864.png → tumor present
+[430/709] tile_x038912_y009216.png → no tumor seen
+[431/709] tile_x038912_y010240.png → no tumor seen
+[432/709] tile_x038912_y011264.png → no tumor seen
+[433/709] tile_x038912_y012288.png → no tumor seen
+[434/709] tile_x038912_y013312.png → no tumor seen
+[435/709] tile_x038912_y014336.png → no tumor seen
+[436/709] tile_x038912_y015360.png → no tumor seen
+[437/709] tile_x038912_y016384.png → no tumor seen
+[438/709] tile_x038912_y017408.png → no tumor seen
+[439/709] tile_x038912_y018432.png → no tumor seen
+[440/709] tile_x038912_y019456.png → no tumor seen
+[441/709] tile_x038912_y020480.png → tumor present
+[442/709] tile_x038912_y021504.png → no tumor seen
+[443/709] tile_x038912_y022528.png → no tumor seen
+[444/709] tile_x038912_y023552.png → no tumor seen
+[445/709] tile_x038912_y024576.png → no tumor seen
+[446/709] tile_x038912_y025600.png → no tumor seen
+[447/709] tile_x038912_y026624.png → no tumor seen
+[448/709] tile_x038912_y027648.png → no tumor seen
+[449/709] tile_x038912_y028672.png → no tumor seen
+[450/709] tile_x038912_y029696.png → tumor present
+[451/709] tile_x038912_y030720.png → no tumor seen
+[452/709] tile_x038912_y031744.png → no tumor seen
+[453/709] tile_x038912_y032768.png → no tumor seen
+[454/709] tile_x038912_y033792.png → tumor present
+[455/709] tile_x038912_y034816.png → tumor present
+[456/709] tile_x038912_y035840.png → tumor present
+[457/709] tile_x038912_y036864.png → tumor present
+[458/709] tile_x038912_y037888.png → tumor present
+[459/709] tile_x039936_y010240.png → no tumor seen
+[460/709] tile_x039936_y011264.png → no tumor seen
+[461/709] tile_x039936_y012288.png → no tumor seen
+[462/709] tile_x039936_y013312.png → no tumor seen
+[463/709] tile_x039936_y014336.png → no tumor seen
+[464/709] tile_x039936_y015360.png → no tumor seen
+[465/709] tile_x039936_y016384.png → tumor present
+[466/709] tile_x039936_y017408.png → tumor present
+[467/709] tile_x039936_y018432.png → no tumor seen
+[468/709] tile_x039936_y019456.png → no tumor seen
+[469/709] tile_x039936_y020480.png → tumor present
+[470/709] tile_x039936_y021504.png → no tumor seen
+[471/709] tile_x039936_y022528.png → no tumor seen
+[472/709] tile_x039936_y023552.png → no tumor seen
+[473/709] tile_x039936_y024576.png → no tumor seen
+[474/709] tile_x039936_y025600.png → no tumor seen
+[475/709] tile_x039936_y026624.png → no tumor seen
+[476/709] tile_x039936_y027648.png → tumor present
+[477/709] tile_x039936_y028672.png → tumor present
+[478/709] tile_x039936_y029696.png → no tumor seen
+[479/709] tile_x039936_y030720.png → no tumor seen
+[480/709] tile_x039936_y031744.png → no tumor seen
+[481/709] tile_x039936_y032768.png → no tumor seen
+[482/709] tile_x039936_y033792.png → no tumor seen
+[483/709] tile_x039936_y034816.png → tumor present
+[484/709] tile_x039936_y035840.png → tumor present
+[485/709] tile_x039936_y036864.png → tumor present
+[486/709] tile_x039936_y037888.png → tumor present
+[487/709] tile_x040960_y011264.png → no tumor seen
+[488/709] tile_x040960_y012288.png → no tumor seen
+[489/709] tile_x040960_y013312.png → no tumor seen
+[490/709] tile_x040960_y014336.png → no tumor seen
+[491/709] tile_x040960_y015360.png → no tumor seen
+[492/709] tile_x040960_y016384.png → no tumor seen
+[493/709] tile_x040960_y017408.png → no tumor seen
+[494/709] tile_x040960_y018432.png → no tumor seen
+[495/709] tile_x040960_y019456.png → no tumor seen
+[496/709] tile_x040960_y020480.png → no tumor seen
+[497/709] tile_x040960_y021504.png → no tumor seen
+[498/709] tile_x040960_y022528.png → no tumor seen
+[499/709] tile_x040960_y023552.png → no tumor seen
+[500/709] tile_x040960_y024576.png → no tumor seen
+[501/709] tile_x040960_y025600.png → no tumor seen
+[502/709] tile_x040960_y026624.png → no tumor seen
+[503/709] tile_x040960_y027648.png → no tumor seen
+[504/709] tile_x040960_y028672.png → no tumor seen
+[505/709] tile_x040960_y029696.png → no tumor seen
+[506/709] tile_x040960_y030720.png → no tumor seen
+[507/709] tile_x040960_y031744.png → no tumor seen
+[508/709] tile_x040960_y032768.png → no tumor seen
+[509/709] tile_x040960_y033792.png → no tumor seen
+[510/709] tile_x040960_y034816.png → no tumor seen
+[511/709] tile_x040960_y035840.png → no tumor seen
+[512/709] tile_x040960_y036864.png → tumor present
+[513/709] tile_x040960_y037888.png → tumor present
+[514/709] tile_x041984_y012288.png → no tumor seen
+[515/709] tile_x041984_y013312.png → no tumor seen
+[516/709] tile_x041984_y014336.png → no tumor seen
+[517/709] tile_x041984_y015360.png → no tumor seen
+[518/709] tile_x041984_y016384.png → no tumor seen
+[519/709] tile_x041984_y017408.png → no tumor seen
+[520/709] tile_x041984_y018432.png → no tumor seen
+[521/709] tile_x041984_y019456.png → no tumor seen
+[522/709] tile_x041984_y020480.png → no tumor seen
+[523/709] tile_x041984_y021504.png → no tumor seen
+[524/709] tile_x041984_y022528.png → no tumor seen
+[525/709] tile_x041984_y023552.png → no tumor seen
+[526/709] tile_x041984_y024576.png → no tumor seen
+[527/709] tile_x041984_y025600.png → no tumor seen
+[528/709] tile_x041984_y026624.png → no tumor seen
+[529/709] tile_x041984_y027648.png → no tumor seen
+[530/709] tile_x041984_y028672.png → no tumor seen
+[531/709] tile_x041984_y029696.png → no tumor seen
+[532/709] tile_x041984_y030720.png → no tumor seen
+[533/709] tile_x041984_y031744.png → no tumor seen
+[534/709] tile_x041984_y032768.png → no tumor seen
+[535/709] tile_x041984_y033792.png → no tumor seen
+[536/709] tile_x041984_y034816.png → no tumor seen
+[537/709] tile_x041984_y035840.png → no tumor seen
+[538/709] tile_x041984_y036864.png → no tumor seen
+[539/709] tile_x041984_y037888.png → no tumor seen
+[540/709] tile_x043008_y012288.png → no tumor seen
+[541/709] tile_x043008_y013312.png → no tumor seen
+[542/709] tile_x043008_y014336.png → no tumor seen
+[543/709] tile_x043008_y015360.png → tumor present
+[544/709] tile_x043008_y016384.png → tumor present
+[545/709] tile_x043008_y017408.png → no tumor seen
+[546/709] tile_x043008_y018432.png → no tumor seen
+[547/709] tile_x043008_y019456.png → no tumor seen
+[548/709] tile_x043008_y020480.png → tumor present
+[549/709] tile_x043008_y021504.png → no tumor seen
+[550/709] tile_x043008_y022528.png → no tumor seen
+[551/709] tile_x043008_y023552.png → no tumor seen
+[552/709] tile_x043008_y024576.png → no tumor seen
+[553/709] tile_x043008_y025600.png → no tumor seen
+[554/709] tile_x043008_y026624.png → no tumor seen
+[555/709] tile_x043008_y027648.png → no tumor seen
+[556/709] tile_x043008_y028672.png → no tumor seen
+[557/709] tile_x043008_y029696.png → no tumor seen
+[558/709] tile_x043008_y030720.png → no tumor seen
+[559/709] tile_x043008_y031744.png → no tumor seen
+[560/709] tile_x043008_y032768.png → tumor present
+[561/709] tile_x043008_y033792.png → no tumor seen
+[562/709] tile_x043008_y034816.png → no tumor seen
+[563/709] tile_x043008_y035840.png → no tumor seen
+[564/709] tile_x043008_y036864.png → no tumor seen
+[565/709] tile_x043008_y037888.png → no tumor seen
+[566/709] tile_x044032_y013312.png → tumor present
+[567/709] tile_x044032_y014336.png → no tumor seen
+[568/709] tile_x044032_y015360.png → no tumor seen
+[569/709] tile_x044032_y016384.png → tumor present
+[570/709] tile_x044032_y017408.png → tumor present
+[571/709] tile_x044032_y018432.png → no tumor seen
+[572/709] tile_x044032_y019456.png → no tumor seen
+[573/709] tile_x044032_y020480.png → no tumor seen
+[574/709] tile_x044032_y021504.png → tumor present
+[575/709] tile_x044032_y022528.png → no tumor seen
+[576/709] tile_x044032_y023552.png → no tumor seen
+[577/709] tile_x044032_y024576.png → no tumor seen
+[578/709] tile_x044032_y025600.png → no tumor seen
+[579/709] tile_x044032_y026624.png → no tumor seen
+[580/709] tile_x044032_y027648.png → no tumor seen
+[581/709] tile_x044032_y028672.png → no tumor seen
+[582/709] tile_x044032_y029696.png → no tumor seen
+[583/709] tile_x044032_y030720.png → no tumor seen
+[584/709] tile_x044032_y031744.png → no tumor seen
+[585/709] tile_x044032_y032768.png → no tumor seen
+[586/709] tile_x044032_y033792.png → no tumor seen
+[587/709] tile_x044032_y034816.png → no tumor seen
+[588/709] tile_x044032_y035840.png → no tumor seen
+[589/709] tile_x044032_y036864.png → no tumor seen
+[590/709] tile_x045056_y014336.png → no tumor seen
+[591/709] tile_x045056_y015360.png → no tumor seen
+[592/709] tile_x045056_y016384.png → no tumor seen
+[593/709] tile_x045056_y017408.png → no tumor seen
+[594/709] tile_x045056_y018432.png → no tumor seen
+[595/709] tile_x045056_y019456.png → no tumor seen
+[596/709] tile_x045056_y020480.png → no tumor seen
+[597/709] tile_x045056_y021504.png → no tumor seen
+[598/709] tile_x045056_y022528.png → no tumor seen
+[599/709] tile_x045056_y023552.png → tumor present
+[600/709] tile_x045056_y024576.png → no tumor seen
+[601/709] tile_x045056_y025600.png → no tumor seen
+[602/709] tile_x045056_y026624.png → no tumor seen
+[603/709] tile_x045056_y027648.png → no tumor seen
+[604/709] tile_x045056_y028672.png → no tumor seen
+[605/709] tile_x045056_y029696.png → no tumor seen
+[606/709] tile_x045056_y030720.png → tumor present
+[607/709] tile_x045056_y031744.png → tumor present
+[608/709] tile_x045056_y032768.png → no tumor seen
+[609/709] tile_x045056_y033792.png → no tumor seen
+[610/709] tile_x045056_y034816.png → no tumor seen
+[611/709] tile_x045056_y035840.png → no tumor seen
+[612/709] tile_x045056_y052224.png → no tumor seen
+[613/709] tile_x046080_y014336.png → no tumor seen
+[614/709] tile_x046080_y015360.png → no tumor seen
+[615/709] tile_x046080_y016384.png → no tumor seen
+[616/709] tile_x046080_y017408.png → no tumor seen
+[617/709] tile_x046080_y018432.png → no tumor seen
+[618/709] tile_x046080_y019456.png → tumor present
+[619/709] tile_x046080_y020480.png → tumor present
+[620/709] tile_x046080_y021504.png → tumor present
+[621/709] tile_x046080_y022528.png → no tumor seen
+[622/709] tile_x046080_y023552.png → no tumor seen
+[623/709] tile_x046080_y024576.png → no tumor seen
+[624/709] tile_x046080_y025600.png → no tumor seen
+[625/709] tile_x046080_y026624.png → no tumor seen
+[626/709] tile_x046080_y027648.png → no tumor seen
+[627/709] tile_x046080_y028672.png → tumor present
+[628/709] tile_x046080_y029696.png → tumor present
+[629/709] tile_x046080_y030720.png → tumor present
+[630/709] tile_x046080_y031744.png → tumor present
+[631/709] tile_x046080_y032768.png → no tumor seen
+[632/709] tile_x046080_y033792.png → no tumor seen
+[633/709] tile_x046080_y034816.png → no tumor seen
+[634/709] tile_x046080_y035840.png → no tumor seen
+[635/709] tile_x046080_y051200.png → no tumor seen
+[636/709] tile_x046080_y052224.png → no tumor seen
+[637/709] tile_x047104_y015360.png → no tumor seen
+[638/709] tile_x047104_y016384.png → no tumor seen
+[639/709] tile_x047104_y017408.png → no tumor seen
+[640/709] tile_x047104_y018432.png → no tumor seen
+[641/709] tile_x047104_y019456.png → tumor present
+[642/709] tile_x047104_y020480.png → tumor present
+[643/709] tile_x047104_y021504.png → no tumor seen
+[644/709] tile_x047104_y022528.png → no tumor seen
+[645/709] tile_x047104_y023552.png → no tumor seen
+[646/709] tile_x047104_y024576.png → no tumor seen
+[647/709] tile_x047104_y025600.png → no tumor seen
+[648/709] tile_x047104_y026624.png → no tumor seen
+[649/709] tile_x047104_y027648.png → no tumor seen
+[650/709] tile_x047104_y028672.png → tumor present
+[651/709] tile_x047104_y029696.png → tumor present
+[652/709] tile_x047104_y030720.png → tumor present
+[653/709] tile_x047104_y031744.png → tumor present
+[654/709] tile_x047104_y032768.png → tumor present
+[655/709] tile_x047104_y033792.png → no tumor seen
+[656/709] tile_x047104_y034816.png → no tumor seen
+[657/709] tile_x047104_y051200.png → no tumor seen
+[658/709] tile_x047104_y052224.png → no tumor seen
+[659/709] tile_x048128_y016384.png → no tumor seen
+[660/709] tile_x048128_y017408.png → tumor present
+[661/709] tile_x048128_y018432.png → no tumor seen
+[662/709] tile_x048128_y019456.png → no tumor seen
+[663/709] tile_x048128_y020480.png → tumor present
+[664/709] tile_x048128_y021504.png → no tumor seen
+[665/709] tile_x048128_y022528.png → no tumor seen
+[666/709] tile_x048128_y023552.png → no tumor seen
+[667/709] tile_x048128_y024576.png → no tumor seen
+[668/709] tile_x048128_y025600.png → no tumor seen
+[669/709] tile_x048128_y026624.png → no tumor seen
+[670/709] tile_x048128_y027648.png → no tumor seen
+[671/709] tile_x048128_y028672.png → tumor present
+[672/709] tile_x048128_y029696.png → tumor present
+[673/709] tile_x048128_y030720.png → no tumor seen
+[674/709] tile_x049152_y017408.png → no tumor seen
+[675/709] tile_x049152_y018432.png → no tumor seen
+[676/709] tile_x049152_y019456.png → no tumor seen
+[677/709] tile_x049152_y020480.png → no tumor seen
+[678/709] tile_x049152_y021504.png → no tumor seen
+[679/709] tile_x049152_y022528.png → no tumor seen
+[680/709] tile_x049152_y023552.png → no tumor seen
+[681/709] tile_x049152_y024576.png → no tumor seen
+[682/709] tile_x049152_y025600.png → no tumor seen
+[683/709] tile_x049152_y026624.png → no tumor seen
+[684/709] tile_x049152_y027648.png → no tumor seen
+[685/709] tile_x050176_y019456.png → no tumor seen
+[686/709] tile_x050176_y020480.png → no tumor seen
+[687/709] tile_x050176_y021504.png → no tumor seen
+[688/709] tile_x050176_y022528.png → no tumor seen
+[689/709] tile_x050176_y023552.png → no tumor seen
+[690/709] tile_x050176_y024576.png → no tumor seen
+[691/709] tile_x050176_y025600.png → no tumor seen
+[692/709] tile_x050176_y026624.png → no tumor seen
+[693/709] tile_x050176_y030720.png → no tumor seen
+[694/709] tile_x051200_y022528.png → no tumor seen
+[695/709] tile_x051200_y023552.png → no tumor seen
+[696/709] tile_x051200_y024576.png → no tumor seen
+[697/709] tile_x051200_y025600.png → no tumor seen
+[698/709] tile_x051200_y026624.png → no tumor seen
+[699/709] tile_x051200_y027648.png → no tumor seen
+[700/709] tile_x052224_y027648.png → no tumor seen
+[701/709] tile_x055296_y052224.png → no tumor seen
+[702/709] tile_x057344_y047104.png → no tumor seen
+[703/709] tile_x057344_y048128.png → no tumor seen
+[704/709] tile_x058368_y046080.png → no tumor seen
+[705/709] tile_x058368_y047104.png → no tumor seen
+[706/709] tile_x059392_y046080.png → no tumor seen
+[707/709] tile_x060416_y045056.png → no tumor seen
+[708/709] tile_x060416_y046080.png → tumor present
+[709/709] tile_x060416_y047104.png → no tumor seen
+┌──────────────────────┬────────┐
+│ (index)              │ Values │
+├──────────────────────┼────────┤
+│ tumor present        │ 114    │
+│ suspicious for tumor │ 0      │
+│ no tumor seen        │ 595    │
+│ non-diagnostic       │ 0      │
+└──────────────────────┴────────┘

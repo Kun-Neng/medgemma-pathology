@@ -1,0 +1,291 @@
+{
+  "counts": {
+    "tumor present": 25,
+    "suspicious for tumor": 0,
+    "no tumor seen": 21,
+    "non-diagnostic": 0
+  },
+  "failed": [
+    "tile_x027648_y021504.png",
+    "tile_x034816_y021504.png",
+    "tile_x036864_y012288.png"
+  ],
+  "tiles": [
+    {
+      "tile": "tile_x023552_y021504.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a diffuse infiltrate of small, round cells with scant cytoplasm and dark nuclei, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x026624_y019456.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a diffuse infiltration of small to medium-sized atypical cells with high cellularity and nuclear pleomorphism, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x032768_y022528.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a dense infiltrate of small, round cells with scant cytoplasm and dark nuclei, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x032768_y031744.png",
+      "tissue": "Metastatic carcinoma",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma characterized by pleomorphic cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio."
+    },
+    {
+      "tile": "tile_x032768_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by large, pleomorphic cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio. These malignant cells are infiltrating the surrounding tissue."
+    },
+    {
+      "tile": "tile_x033792_y030720.png",
+      "tissue": "Metastatic carcinoma",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma characterized by pleomorphic cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio."
+    },
+    {
+      "tile": "tile_x033792_y031744.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma characterized by large cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio. These malignant cells are infiltrating the surrounding tissue."
+    },
+    {
+      "tile": "tile_x033792_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by large cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio, infiltrating the surrounding tissue."
+    },
+    {
+      "tile": "tile_x034816_y029696.png",
+      "tissue": "High-grade carcinoma",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma characterized by large cells with prominent nucleoli and high nuclear-to-cytoplasmic ratios. These malignant cells are infiltrating the surrounding stroma."
+    },
+    {
+      "tile": "tile_x034816_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by a diffuse infiltration of large, pleomorphic cells with high nuclear-to-cytoplasmic ratios and prominent nucleoli."
+    },
+    {
+      "tile": "tile_x034816_y031744.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma characterized by pleomorphic nuclei, prominent nucleoli, and a high nuclear-to-cytoplasmic ratio. The tumor cells are arranged in a solid pattern with minimal stromal component."
+    },
+    {
+      "tile": "tile_x034816_y032768.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma with significant cellular pleomorphism and prominent nucleoli. These tumor cells are infiltrating the lymph node architecture."
+    },
+    {
+      "tile": "tile_x035840_y031744.png",
+      "tissue": "High-grade malignant tumor",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by large cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio, infiltrating the surrounding stroma."
+    },
+    {
+      "tile": "tile_x035840_y032768.png",
+      "tissue": "Metastatic carcinoma",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated carcinoma characterized by large cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio. The tumor cells are infiltrating the surrounding tissue."
+    },
+    {
+      "tile": "tile_x036864_y018432.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a dense infiltrate of small, round cells with scant cytoplasm and high nuclear-to-cytoplasmic ratios, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x037888_y014336.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a diffuse infiltration of small to medium-sized cells with high nuclear density, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x038912_y019456.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a diffuse infiltration of small, round, blue cells with scant cytoplasm, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x038912_y034816.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by large cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio. These malignant cells are infiltrating the surrounding stroma."
+    },
+    {
+      "tile": "tile_x038912_y035840.png",
+      "tissue": "High-grade malignant neoplasm",
+      "assessment": "tumor present",
+      "findings": "The tissue is composed of poorly differentiated tumor cells with significant pleomorphism, prominent nucleoli, and a high nuclear-to-cytoplasmic ratio."
+    },
+    {
+      "tile": "tile_x038912_y036864.png",
+      "tissue": "Lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by large, pleomorphic cells with prominent nucleoli and a high nuclear-to-cytoplasmic ratio."
+    },
+    {
+      "tile": "tile_x039936_y035840.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by a dense infiltrate of small, round cells with scant cytoplasm and high nuclear-to-cytoplasmic ratios. The cells are densely packed with minimal intervening stroma."
+    },
+    {
+      "tile": "tile_x039936_y036864.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by a diffuse infiltration of large, pleomorphic cells with high nuclear-to-cytoplasmic ratios and prominent nucleoli."
+    },
+    {
+      "tile": "tile_x046080_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by a diffuse infiltration of large, pleomorphic cells with high nuclear-to-cytoplasmic ratios and prominent nucleoli."
+    },
+    {
+      "tile": "tile_x047104_y029696.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade, poorly differentiated neoplasm characterized by a diffuse infiltration of large, pleomorphic cells with high nuclear-to-cytoplasmic ratios and prominent nucleoli."
+    },
+    {
+      "tile": "tile_x047104_y030720.png",
+      "tissue": "lymph node",
+      "assessment": "tumor present",
+      "findings": "The image shows a high-grade neoplasm characterized by a diffuse infiltration of large, pleomorphic cells with high nuclear-to-cytoplasmic ratios and prominent nucleoli."
+    },
+    {
+      "tile": "tile_x017408_y027648.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The tissue consists of a dense lymphoid stroma with numerous small lymphocytes. No atypical cells or evidence of malignancy are present."
+    },
+    {
+      "tile": "tile_x017408_y029696.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense cluster of small, round lymphocytes, which is consistent with normal lymphoid tissue."
+    },
+    {
+      "tile": "tile_x019456_y020480.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The tissue consists of a dense population of small lymphocytes and connective tissue. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x020480_y017408.png",
+      "tissue": "Lymphoid tissue",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes."
+    },
+    {
+      "tile": "tile_x021504_y020480.png",
+      "tissue": "lymphoid tissue",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small, round lymphocytes with scant cytoplasm. No atypical cells or evidence of malignancy are identified."
+    },
+    {
+      "tile": "tile_x023552_y020480.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "No tumor seen. The tissue is a lymph node with a dense infiltrate of small lymphocytes."
+    },
+    {
+      "tile": "tile_x024576_y021504.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small, round lymphocytes. No metastatic tumor cells are identified."
+    },
+    {
+      "tile": "tile_x025600_y023552.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The tissue consists of a dense infiltrate of small lymphocytes and adipose tissue. No neoplastic cells are identified."
+    },
+    {
+      "tile": "tile_x026624_y014336.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The tissue is composed of lymphocytes and adipose tissue. No tumor cells are identified in this field."
+    },
+    {
+      "tile": "tile_x026624_y030720.png",
+      "tissue": "lymphoid tissue",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small, round lymphocytes. No atypical cells or tumor cells are identified."
+    },
+    {
+      "tile": "tile_x027648_y015360.png",
+      "tissue": "lymphoid tissue",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes with no evidence of neoplastic cells or tumor."
+    },
+    {
+      "tile": "tile_x028672_y012288.png",
+      "tissue": "Lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a diffuse infiltrate of small, round cells with scant cytoplasm and dark nuclei, consistent with a high-grade lymphoma."
+    },
+    {
+      "tile": "tile_x028672_y015360.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The tissue consists of a dense infiltrate of small lymphocytes and adipose tissue. No atypical cells or evidence of malignancy are present."
+    },
+    {
+      "tile": "tile_x030720_y015360.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes and adipose tissue. No atypical cells or evidence of malignancy are present."
+    },
+    {
+      "tile": "tile_x032768_y016384.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a normal lymphoid architecture with lymphocytes and adipose tissue. No tumor cells are identified."
+    },
+    {
+      "tile": "tile_x037888_y022528.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes. No atypical cells or evidence of malignancy are present."
+    },
+    {
+      "tile": "tile_x038912_y011264.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small, round lymphocytes with scant cytoplasm. No atypical cells or evidence of metastatic tumor are identified."
+    },
+    {
+      "tile": "tile_x038912_y013312.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small lymphocytes with scant cytoplasm. No atypical cells or evidence of malignancy are identified."
+    },
+    {
+      "tile": "tile_x039936_y018432.png",
+      "tissue": "Lymphoid tissue",
+      "assessment": "no tumor seen",
+      "findings": "The image shows a dense infiltrate of small, round lymphocytes with scant cytoplasm. No atypical cells or evidence of metastatic tumor are identified in this field."
+    },
+    {
+      "tile": "tile_x047104_y052224.png",
+      "tissue": "not identifiable",
+      "assessment": "no tumor seen",
+      "findings": "The tile consists primarily of empty background with a few scattered cells."
+    },
+    {
+      "tile": "tile_x055296_y052224.png",
+      "tissue": "lymph node",
+      "assessment": "no tumor seen",
+      "findings": "The tissue consists of a dense infiltrate of small, round lymphocytes. No atypical cells or tumor cells are identified."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+[1/49] tile_x017408_y027648.png → no tumor seen
+[2/49] tile_x017408_y029696.png → no tumor seen
+[3/49] tile_x019456_y020480.png → no tumor seen
+[4/49] tile_x020480_y017408.png → no tumor seen
+[5/49] tile_x021504_y020480.png → no tumor seen
+[6/49] tile_x023552_y020480.png → no tumor seen
+[7/49] tile_x023552_y021504.png → no tumor seen
+[8/49] tile_x024576_y021504.png → no tumor seen
+[9/49] tile_x025600_y023552.png → no tumor seen
+[10/49] tile_x026624_y014336.png → no tumor seen
+[11/49] tile_x026624_y019456.png → tumor present
+[12/49] tile_x026624_y030720.png → no tumor seen
+[13/49] tile_x027648_y015360.png → no tumor seen
+[14/49] tile_x027648_y021504.png → no tumor seen
+[15/49] tile_x028672_y012288.png → no tumor seen
+[16/49] tile_x028672_y015360.png → no tumor seen
+[17/49] tile_x030720_y015360.png → no tumor seen
+[18/49] tile_x032768_y016384.png → no tumor seen
+[19/49] tile_x032768_y022528.png → no tumor seen
+[20/49] tile_x032768_y031744.png → tumor present
+[21/49] tile_x032768_y032768.png → tumor present
+[22/49] tile_x033792_y030720.png → tumor present
+[23/49] tile_x033792_y031744.png → tumor present
+[24/49] tile_x033792_y032768.png → tumor present
+[25/49] tile_x034816_y021504.png → no tumor seen
+[26/49] tile_x034816_y029696.png → tumor present
+[27/49] tile_x034816_y030720.png → tumor present
+[28/49] tile_x034816_y031744.png → tumor present
+[29/49] tile_x034816_y032768.png → tumor present
+[30/49] tile_x035840_y031744.png → tumor present
+[31/49] tile_x035840_y032768.png → tumor present
+[32/49] tile_x036864_y012288.png → no tumor seen
+[33/49] tile_x036864_y018432.png → no tumor seen
+[34/49] tile_x037888_y014336.png → no tumor seen
+[35/49] tile_x037888_y022528.png → no tumor seen
+[36/49] tile_x038912_y011264.png → no tumor seen
+[37/49] tile_x038912_y013312.png → no tumor seen
+[38/49] tile_x038912_y019456.png → no tumor seen
+[39/49] tile_x038912_y034816.png → tumor present
+[40/49] tile_x038912_y035840.png → tumor present
+[41/49] tile_x038912_y036864.png → tumor present
+[42/49] tile_x039936_y018432.png → no tumor seen
+[43/49] tile_x039936_y035840.png → tumor present
+[44/49] tile_x039936_y036864.png → tumor present
+[45/49] tile_x046080_y030720.png → tumor present
+[46/49] tile_x047104_y029696.png → tumor present
+[47/49] tile_x047104_y030720.png → tumor present
+[48/49] tile_x047104_y052224.png → no tumor seen
+[49/49] tile_x055296_y052224.png → no tumor seen
+┌──────────────────────┬────────┐
+│ (index)              │ Values │
+├──────────────────────┼────────┤
+│ tumor present        │ 20     │
+│ suspicious for tumor │ 0      │
+│ no tumor seen        │ 29     │
+│ non-diagnostic       │ 0      │
+└──────────────────────┴────────┘
